@@ -1,0 +1,14 @@
+# segredos
+.env
+.env.*
+*.key
+*.pem
+
+# node
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# OS
+Thumbs.db
+.DS_Store

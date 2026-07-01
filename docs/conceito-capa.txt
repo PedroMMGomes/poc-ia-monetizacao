@@ -1,0 +1,18 @@
+README hero banner for "POCs de IA para Monetizar" — three real, runnable proofs-of-concept (an eval-runner, an MCP server, and a WhatsApp quote agent) that turn AI engineering skill into revenue. Thesis: from research → runnable POCs → money.
+
+Editorial isometric 3D illustration, premium tech palette: deep navy base (#0B1E2D), glowing teal/cyan (#22D3EE/#2DD4BF) primary, warm amber (#F59E0B) accent (amber = money/value energy), soft off-white subjects. Dot-grid backdrop. Studio lighting, soft shadows, subtle bloom, high detail. No watermark, no logos.
+
+Composition (wide hero, 3 depth planes, ≤6 visual blocks):
+
+BACKGROUND — navy sky, faint dot-grid, a low teal constellation arc, generous headroom.
+
+MID PLANE (action band):
+- CENTER (the hero): three glowing translucent "module/panel" cards arranged in a tidy fan/cluster, each clearly distinct, representing the 3 POCs: (1) a card with a checkmark-in-gauge icon (eval/quality), (2) a card with a plug/connector icon (MCP server), (3) a card with a chat-bubble icon (WhatsApp agent). Each card has a subtle unique accent color tint (cyan, teal, amber). The trio is the central, most luminous subject.
+- LEFT: a small "research/report" artifact — a glowing document/page with faint chart lines, suggesting the opportunities dossier feeding the POCs. Low, atmospheric, behind the trio.
+- RIGHT (the OUTCOME, brightest amber point): a rising arrow / small coin-like token / glowing upward trend badge in amber above the trio, signaling "revenue/monetization" — the money these POCs unlock. Keep it tasteful (no literal cash piles): a clean upward amber arrow inside a soft halo.
+
+FOREGROUND — subtle reflective ground plane catching navy/cyan/amber highlights.
+
+Mood: confident, commercial-premium, builder energy. The visual hierarchy: the THREE POC CARDS (center) are the protagonists; research (left) feeds them; the amber revenue arrow (right) is the payoff.
+
+Do NOT include: office/business scenes, suits, literal money piles/casino, sales charts of stock, wireframe spheres, generic abstract beauty without meaning, social icons, watermarks, brand logos.
